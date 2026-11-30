@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-11-22T09:27:48.000Z",
+  "updated": "2026-11-30T20:38:18.583Z",
   "sets": [
     {
       "id": "20260930-seed12",
@@ -193,7 +193,6 @@
           "wf_triangle",
           "wf_trapezoid",
           "wf_am",
-          "wf_fm",
           "wf_binaural",
           "wf_burst",
           "wf_composite",
@@ -244,11 +243,9 @@
         "waveforms": [
           "wf_triangle",
           "wf_trapezoid",
-          "wf_stepped",
           "wf_am",
           "wf_binaural",
           "wf_burst",
-          "wf_dampsine",
           "wf_composite",
           "wf_noise",
           "wf_granular",
@@ -257,7 +254,8 @@
           "wf_dampsquare",
           "wf_invsaw",
           "wf_sawtooth",
-          "wf_fm"
+          "wf_stepped",
+          "wf_dampsine"
         ],
         "wfHand": false,
         "phraseRepeat": "1",
@@ -507,6 +505,7 @@
       "session": {
         "waveforms": [
           "wf_triangle",
+          "wf_trapezoid",
           "wf_am",
           "wf_fm",
           "wf_burst",
@@ -518,12 +517,12 @@
           "wf_stepped",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:43:36.481Z",
@@ -671,17 +670,17 @@
           "wf_square",
           "wf_pulse25",
           "wf_dampsquare",
-          "wf_invsaw",
           "wf_sawtooth",
           "wf_fm",
-          "wf_granular"
+          "wf_granular",
+          "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:43:36.481Z",
@@ -1121,15 +1120,14 @@
           "wf_dampsquare",
           "wf_invsaw",
           "wf_sawtooth",
-          "wf_fm",
-          "wf_granular"
+          "wf_fm"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.023Z",
@@ -1219,6 +1217,7 @@
         "waveforms": [
           "wf_triangle",
           "wf_trapezoid",
+          "wf_stepped",
           "wf_am",
           "wf_binaural",
           "wf_burst",
@@ -1230,8 +1229,7 @@
           "wf_pulse25",
           "wf_dampsquare",
           "wf_invsaw",
-          "wf_sawtooth",
-          "wf_stepped"
+          "wf_sawtooth"
         ],
         "wfHand": false,
         "phraseRepeat": "1",
@@ -1389,17 +1387,17 @@
           "wf_square",
           "wf_pulse25",
           "wf_dampsquare",
-          "wf_invsaw",
           "wf_sawtooth",
           "wf_fm",
-          "wf_granular"
+          "wf_granular",
+          "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.023Z",
@@ -1432,23 +1430,24 @@
       "session": {
         "waveforms": [
           "wf_triangle",
+          "wf_trapezoid",
           "wf_am",
           "wf_fm",
           "wf_burst",
           "wf_composite",
+          "wf_noise",
           "wf_square",
           "wf_pulse25",
           "wf_dampsquare",
           "wf_stepped",
-          "wf_noise",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.024Z",
@@ -1541,22 +1540,23 @@
           "wf_dampsine",
           "wf_noise",
           "wf_pulse25",
+          "wf_dampsquare",
           "wf_sawtooth",
           "wf_triangle",
           "wf_am",
           "wf_fm",
           "wf_binaural",
           "wf_composite",
+          "wf_granular",
           "wf_square",
-          "wf_dampsquare",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.024Z",
@@ -1657,17 +1657,16 @@
           "wf_square",
           "wf_pulse25",
           "wf_dampsquare",
-          "wf_invsaw",
           "wf_sawtooth",
           "wf_fm",
-          "wf_granular"
+          "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.024Z",
@@ -1856,7 +1855,6 @@
           "wf_triangle",
           "wf_trapezoid",
           "wf_stepped",
-          "wf_am",
           "wf_binaural",
           "wf_burst",
           "wf_dampsine",
@@ -1868,6 +1866,7 @@
           "wf_dampsquare",
           "wf_invsaw",
           "wf_sawtooth",
+          "wf_am",
           "wf_fm"
         ],
         "wfHand": false,
@@ -2125,7 +2124,6 @@
           "wf_sawtooth",
           "wf_fm",
           "wf_binaural",
-          "wf_granular",
           "wf_invsaw"
         ],
         "wfHand": false,
@@ -2413,28 +2411,28 @@
       "rife": "",
       "session": {
         "waveforms": [
-          "wf_triangle",
           "wf_trapezoid",
           "wf_stepped",
-          "wf_am",
           "wf_burst",
           "wf_dampsine",
-          "wf_composite",
           "wf_noise",
-          "wf_square",
           "wf_pulse25",
-          "wf_dampsquare",
           "wf_sawtooth",
+          "wf_triangle",
+          "wf_am",
           "wf_fm",
           "wf_binaural",
+          "wf_composite",
+          "wf_square",
+          "wf_dampsquare",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.025Z",
@@ -2513,6 +2511,7 @@
       "rife": "",
       "session": {
         "waveforms": [
+          "wf_triangle",
           "wf_trapezoid",
           "wf_stepped",
           "wf_am",
@@ -2525,7 +2524,6 @@
           "wf_pulse25",
           "wf_dampsquare",
           "wf_sawtooth",
-          "wf_triangle",
           "wf_binaural",
           "wf_invsaw"
         ],
@@ -2614,28 +2612,23 @@
       "rife": "",
       "session": {
         "waveforms": [
-          "wf_triangle",
-          "wf_trapezoid",
           "wf_am",
-          "wf_binaural",
           "wf_burst",
-          "wf_dampsine",
           "wf_composite",
           "wf_square",
-          "wf_pulse25",
           "wf_dampsquare",
+          "wf_triangle",
           "wf_stepped",
-          "wf_fm",
           "wf_noise",
-          "wf_invsaw",
-          "wf_sawtooth"
+          "wf_pulse25",
+          "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.025Z",
@@ -2663,6 +2656,7 @@
       "session": {
         "waveforms": [
           "wf_triangle",
+          "wf_trapezoid",
           "wf_am",
           "wf_fm",
           "wf_burst",
@@ -2711,22 +2705,23 @@
       "session": {
         "waveforms": [
           "wf_triangle",
+          "wf_trapezoid",
           "wf_am",
           "wf_burst",
           "wf_composite",
+          "wf_noise",
           "wf_square",
           "wf_pulse25",
           "wf_dampsquare",
           "wf_stepped",
-          "wf_noise",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.025Z",
@@ -2758,26 +2753,23 @@
         "waveforms": [
           "wf_triangle",
           "wf_trapezoid",
-          "wf_stepped",
           "wf_am",
           "wf_fm",
           "wf_burst",
-          "wf_dampsine",
           "wf_composite",
           "wf_noise",
           "wf_square",
           "wf_pulse25",
           "wf_dampsquare",
-          "wf_sawtooth",
-          "wf_binaural",
+          "wf_stepped",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.025Z",
@@ -2812,7 +2804,6 @@
           "wf_trapezoid",
           "wf_stepped",
           "wf_am",
-          "wf_fm",
           "wf_binaural",
           "wf_burst",
           "wf_dampsine",
@@ -2823,7 +2814,8 @@
           "wf_pulse25",
           "wf_dampsquare",
           "wf_invsaw",
-          "wf_sawtooth"
+          "wf_sawtooth",
+          "wf_fm"
         ],
         "wfHand": false,
         "phraseRepeat": "1",
@@ -2930,15 +2922,14 @@
           "wf_sawtooth",
           "wf_fm",
           "wf_binaural",
-          "wf_granular",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-06T22:17:37.480Z",
@@ -2984,15 +2975,14 @@
           "wf_sawtooth",
           "wf_fm",
           "wf_binaural",
-          "wf_granular",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-06T22:17:37.480Z",
@@ -3234,15 +3224,14 @@
           "wf_sawtooth",
           "wf_fm",
           "wf_binaural",
-          "wf_granular",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-09-30T15:23:04.681Z",
@@ -3370,27 +3359,22 @@
         "waveforms": [
           "wf_triangle",
           "wf_trapezoid",
-          "wf_stepped",
           "wf_am",
           "wf_burst",
-          "wf_dampsine",
           "wf_composite",
           "wf_noise",
           "wf_square",
           "wf_pulse25",
           "wf_dampsquare",
-          "wf_sawtooth",
-          "wf_fm",
-          "wf_binaural",
-          "wf_granular",
+          "wf_stepped",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-09-30T15:23:04.681Z",
@@ -3468,18 +3452,18 @@
         "waveforms": [
           "wf_trapezoid",
           "wf_stepped",
-          "wf_am",
           "wf_burst",
           "wf_dampsine",
-          "wf_composite",
           "wf_noise",
-          "wf_square",
           "wf_pulse25",
-          "wf_dampsquare",
           "wf_sawtooth",
           "wf_triangle",
+          "wf_am",
           "wf_fm",
           "wf_binaural",
+          "wf_composite",
+          "wf_square",
+          "wf_dampsquare",
           "wf_invsaw"
         ],
         "wfHand": false,
@@ -3512,21 +3496,16 @@
       "rife": "7.83, 14.1",
       "session": {
         "waveforms": [
-          "wf_trapezoid",
-          "wf_stepped",
           "wf_am",
           "wf_fm",
-          "wf_binaural",
           "wf_burst",
-          "wf_dampsine",
           "wf_composite",
           "wf_noise",
           "wf_square",
-          "wf_pulse25",
           "wf_dampsquare",
-          "wf_sawtooth",
           "wf_triangle",
-          "wf_granular",
+          "wf_stepped",
+          "wf_pulse25",
           "wf_invsaw"
         ],
         "wfHand": false,
@@ -3609,7 +3588,6 @@
           "wf_trapezoid",
           "wf_stepped",
           "wf_am",
-          "wf_fm",
           "wf_burst",
           "wf_dampsine",
           "wf_composite",
@@ -3619,6 +3597,7 @@
           "wf_dampsquare",
           "wf_sawtooth",
           "wf_triangle",
+          "wf_fm",
           "wf_binaural",
           "wf_granular",
           "wf_invsaw"
@@ -3747,16 +3726,18 @@
         "waveforms": [
           "wf_triangle",
           "wf_am",
-          "wf_impact",
-          "wf_invsaw",
-          "wf_stepped",
           "wf_binaural",
           "wf_burst",
           "wf_dampsine",
           "wf_composite",
           "wf_noise",
+          "wf_impact",
           "wf_pulse25",
-          "wf_sawtooth"
+          "wf_dampsquare",
+          "wf_invsaw",
+          "wf_sawtooth",
+          "wf_trapezoid",
+          "wf_stepped"
         ],
         "wfHand": false,
         "phraseRepeat": "1",
