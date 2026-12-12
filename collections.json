@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-10-21T16:49:28.709Z",
+  "updated": "2026-12-12T21:28:11.912Z",
   "collections": [
     {
       "id": "self-explorer",
@@ -247,7 +247,7 @@
       "id": "after-virus",
       "kind": "topic",
       "name": "After a virus",
-      "blurb": "Viral debris, misfolded proteins, and what the immune system leaves",
+      "blurb": "Viral fragments, misfolded proteins, and what the immune system leaves",
       "sets": [
         "20261006-viru01",
         "20261006-viru02",
