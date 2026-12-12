@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-11-30T20:38:18.583Z",
+  "updated": "2026-12-12T21:28:10.519Z",
   "sets": [
     {
       "id": "20260930-seed12",
@@ -362,12 +362,12 @@
           "wf_binaural",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:43:36.481Z",
@@ -568,12 +568,12 @@
           "wf_binaural",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:43:36.481Z",
@@ -726,12 +726,12 @@
           "wf_sawtooth",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.023Z",
@@ -779,12 +779,12 @@
           "wf_fm",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.023Z",
@@ -958,12 +958,12 @@
           "wf_fm",
           "wf_square"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.023Z",
@@ -1012,12 +1012,12 @@
           "wf_dampsquare",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.023Z",
@@ -1496,12 +1496,12 @@
           "wf_dampsquare",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.024Z",
@@ -1818,12 +1818,12 @@
           "wf_binaural",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.024Z",
@@ -1971,12 +1971,12 @@
           "wf_binaural",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.024Z",
@@ -2074,12 +2074,12 @@
           "wf_binaural",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.024Z",
@@ -2277,12 +2277,12 @@
           "wf_dampsquare",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.025Z",
@@ -2331,12 +2331,12 @@
           "wf_dampsquare",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.025Z",
@@ -2378,12 +2378,12 @@
           "wf_dampsquare",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.025Z",
@@ -2477,12 +2477,12 @@
           "wf_binaural",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.025Z",
@@ -2577,12 +2577,12 @@
           "wf_stepped",
           "wf_noise"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-10-07T02:13:50.025Z",
@@ -3326,12 +3326,12 @@
           "wf_binaural",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-09-30T15:23:04.681Z",
@@ -3413,12 +3413,12 @@
           "wf_dampsquare",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-09-30T15:23:04.681Z",
@@ -3646,12 +3646,12 @@
           "wf_dampsquare",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-09-30T15:23:04.682Z",
@@ -3694,12 +3694,12 @@
           "wf_dampsquare",
           "wf_invsaw"
         ],
+        "wfHand": false,
         "phraseRepeat": "1",
         "frequencyMode": "proportional",
         "sessionTimer": "",
         "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": "",
-        "wfHand": false
+        "delayBetweenCyclesMinutes": ""
       },
       "doctrine": "v27.44",
       "published": "2026-09-30T15:23:04.682Z",
