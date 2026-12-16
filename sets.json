@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-14T20:39:19.426Z",
+  "updated": "2026-12-16T04:46:13.728Z",
   "sets": [
     {
       "id": "20260930-seed12",
@@ -1118,12 +1118,15 @@
           "wf_dampsine",
           "wf_composite",
           "wf_noise",
+          "wf_arpeggio",
           "wf_square",
           "wf_pulse25",
           "wf_dampsquare",
           "wf_invsaw",
           "wf_sawtooth",
-          "wf_fm"
+          "wf_fm",
+          "wf_granular",
+          "wf_impact"
         ],
         "wfHand": false,
         "phraseRepeat": "1",
@@ -1810,7 +1813,6 @@
           "wf_trapezoid",
           "wf_stepped",
           "wf_am",
-          "wf_binaural",
           "wf_burst",
           "wf_dampsine",
           "wf_composite",
@@ -1820,7 +1822,7 @@
           "wf_dampsquare",
           "wf_sawtooth",
           "wf_fm",
-          "wf_granular",
+          "wf_binaural",
           "wf_invsaw"
         ],
         "wfHand": false,
