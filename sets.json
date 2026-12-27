@@ -1,12 +1,12 @@
 {
   "v": 1,
-  "updated": "2026-12-27T19:11:14.227Z",
+  "updated": "2026-12-27T21:34:21.000Z",
   "sets": [
     {
       "id": "20260930-seed12",
-      "name": "Spirals and solids",
+      "name": "Sacred geometry: spirals and solids",
       "handle": "Naturalist Home",
-      "note": "A geometry-only list I run quietly in the background while drawing.",
+      "note": "A geometry-only list. Quiet background for drawing or desk work.",
       "tags": [
         "Sacred Geometry Architecture"
       ],
@@ -171,7 +171,7 @@
       "id": "20261006-prac01",
       "name": "Between clients",
       "handle": "Naturalist Home",
-      "note": "Five minutes between appointments: what I picked up, then my own edges.",
+      "note": "For five minutes between appointments: what was picked up, then your own edges.",
       "tags": [
         "Spiritual Protection Architect",
         "Aura / Subtle Body",
@@ -221,7 +221,7 @@
       "id": "20261006-prac02",
       "name": "End of the clinic day",
       "handle": "Naturalist Home",
-      "note": "After the last client, before I go home.",
+      "note": "For after the last client, before you go home.",
       "tags": [
         "Energetic Clearing",
         "Brain / Nervous System",
@@ -796,7 +796,7 @@
       "id": "20261006-horm03",
       "name": "The monthly cycle",
       "handle": "Naturalist Home",
-      "note": "I play this in the week before the cycle turns: hormones, the pelvic channels, then the points.",
+      "note": "For the week before the cycle turns: hormones, the pelvic channels, then the points.",
       "tags": [
         "Hormonal / Endocrine",
         "Meridian",
@@ -977,7 +977,7 @@
       "id": "20261006-reac02",
       "name": "Pollen season",
       "handle": "Naturalist Home",
-      "note": "My spring and late-summer set: the pollens, the airways, then the points around the nose.",
+      "note": "For spring and late summer: the pollens, the airways, then the points around the nose.",
       "tags": [
         "Respiratory",
         "Immune",
@@ -1404,9 +1404,9 @@
     },
     {
       "id": "20261006-viru01",
-      "name": "Viral fragments and misfolded proteins",
+      "name": "After a bug: fragments and proteins",
       "handle": "Naturalist Home",
-      "note": "What a virus leaves: its fragments and proteins, misfolded proteins with them, and where they wait.",
+      "note": "What a bug leaves: its fragments and proteins, misfolded proteins with them, and where they wait.",
       "tags": [
         "Infection",
         "Immune",
@@ -1723,7 +1723,7 @@
     },
     {
       "id": "20261006-elem01",
-      "name": "Wood: Liver and Gallbladder",
+      "name": "Wood Element: Liver and Gallbladder",
       "handle": "Naturalist Home",
       "note": "Wood's channels and points, then anger and its cousins.",
       "tags": [
@@ -1774,7 +1774,7 @@
     },
     {
       "id": "20261006-elem02",
-      "name": "Fire: Heart and Small Intestine",
+      "name": "Fire Element: Heart and Small Intestine",
       "handle": "Naturalist Home",
       "note": "The four Fire channels and two calming points, then overexcitement.",
       "tags": [
@@ -1825,7 +1825,7 @@
     },
     {
       "id": "20261006-elem03",
-      "name": "Earth: Stomach and Spleen",
+      "name": "Earth Element: Stomach and Spleen",
       "handle": "Naturalist Home",
       "note": "Earth's channels and points, then worry.",
       "tags": [
@@ -1877,7 +1877,7 @@
     },
     {
       "id": "20261006-elem04",
-      "name": "Metal: Lung and Large Intestine",
+      "name": "Metal Element: Lung and Large Intestine",
       "handle": "Naturalist Home",
       "note": "Metal's channels and points, then grief.",
       "tags": [
@@ -1928,7 +1928,7 @@
     },
     {
       "id": "20261006-elem05",
-      "name": "Water: Kidney and Bladder",
+      "name": "Water Element: Kidney and Bladder",
       "handle": "Naturalist Home",
       "note": "Water's channels and points, then fear.",
       "tags": [
@@ -1980,7 +1980,7 @@
     },
     {
       "id": "20261006-cloc01",
-      "name": "Daytime channels",
+      "name": "Organ clock: daytime channels",
       "handle": "Naturalist Home",
       "note": "The channels from the early hours to mid-afternoon, in clock order: Lung to Small Intestine.",
       "tags": [
@@ -2029,9 +2029,9 @@
     },
     {
       "id": "20261006-cloc02",
-      "name": "Night channels",
+      "name": "Organ clock: night channels",
       "handle": "Naturalist Home",
-      "note": "Mid-afternoon to the early hours, in clock order: Bladder to Liver. I play it in the evening.",
+      "note": "Mid-afternoon to the early hours, in clock order: Bladder to Liver. Suits the evening.",
       "tags": [
         "Meridian",
         "Sleep / Circadian Ecology",
@@ -2232,7 +2232,7 @@
     },
     {
       "id": "20261006-chak01",
-      "name": "Root to crown",
+      "name": "Seven chakras, root to crown",
       "handle": "Naturalist Home",
       "note": "All seven centers from the base up, then the network as a whole.",
       "tags": [
@@ -2281,7 +2281,7 @@
     },
     {
       "id": "20261006-chak02",
-      "name": "The lower three",
+      "name": "Lower chakras: root, sacral, solar plexus",
       "handle": "Naturalist Home",
       "note": "Root, sacral and solar plexus with their colors, then what the lower centers hold.",
       "tags": [
@@ -2331,7 +2331,7 @@
     },
     {
       "id": "20261006-chak03",
-      "name": "The upper four",
+      "name": "Upper chakras: heart to crown",
       "handle": "Naturalist Home",
       "note": "Heart to crown with their colors, then the throat's signal line.",
       "tags": [
@@ -2572,7 +2572,7 @@
       "id": "20261006-room01",
       "name": "After an argument",
       "handle": "Naturalist Home",
-      "note": "I leave this running in the room afterwards, with the door closed.",
+      "note": "For the room afterwards, with the door closed.",
       "tags": [
         "For a room",
         "Energetic Clearing",
@@ -2620,7 +2620,7 @@
       "id": "20261006-nutr01",
       "name": "Digestion, top to bottom",
       "handle": "Naturalist Home",
-      "note": "I play this before lunch: the stomach first, then down through the gut.",
+      "note": "For before lunch: the stomach first, then down through the gut.",
       "tags": [
         "Gut / Digestive",
         "Meridian",
@@ -2673,7 +2673,7 @@
       "id": "20261006-nutr02",
       "name": "Fuel and food chemistry",
       "handle": "Naturalist Home",
-      "note": "My kitchen-day set, after the week's shopping is put away.",
+      "note": "For a kitchen day, after the week's shopping is put away.",
       "tags": [
         "Metabolic",
         "Cellular",
@@ -2780,7 +2780,7 @@
       "id": "20261006-emot02",
       "name": "Fear, worry and stress",
       "handle": "Naturalist Home",
-      "note": "My pick after a tense week: the feelings first, then the body's alarm system.",
+      "note": "For after a tense week: the feelings first, then the body's alarm system.",
       "tags": [
         "Emotional / Trauma Architectur",
         "Brain / Nervous System",
@@ -2970,7 +2970,7 @@
       "id": "20260930-seed01",
       "name": "Evening wind-down",
       "handle": "Naturalist Home",
-      "note": "I play this after dinner with the lights low, then leave it running while I read.",
+      "note": "For after dinner with the lights low, or while you read.",
       "tags": [
         "Sleep / Circadian Ecology",
         "Meridian",
@@ -3021,7 +3021,7 @@
       "id": "20260930-seed02",
       "name": "Morning opener",
       "handle": "Naturalist Home",
-      "note": "I play this with my first coffee, before I open the laptop.",
+      "note": "For the first quiet minutes of the day, before the laptop opens.",
       "tags": [
         "Meridian",
         "Coherence"
@@ -3070,7 +3070,7 @@
       "id": "20260930-seed03",
       "name": "First session opener",
       "handle": "Naturalist Home",
-      "note": "What I start a new client with: whole field first, then the layers, nothing narrow yet.",
+      "note": "For a first visit: the whole field first, then the layers, nothing narrow yet.",
       "tags": [
         "Energetic Field Architecture",
         "Coherence"
@@ -3121,7 +3121,7 @@
       "id": "20260930-seed04",
       "name": "Closing a session",
       "handle": "Naturalist Home",
-      "note": "The last ten minutes with a client, the same list every time.",
+      "note": "For the last ten minutes with a client, the same list every time.",
       "tags": [
         "Energetic Clearing",
         "Coherence"
@@ -3162,9 +3162,9 @@
     },
     {
       "id": "20260930-seed05",
-      "name": "Four Gates",
+      "name": "Four Gates: Hegu and Taichong",
       "handle": "Naturalist Home",
-      "note": "Hegu and Taichong with their channels. I use it as a short opener before point work.",
+      "note": "The four points with their channels. A short opener before point work.",
       "tags": [
         "Meridian"
       ],
@@ -3206,9 +3206,9 @@
     },
     {
       "id": "20260930-seed06",
-      "name": "Twelve channels",
+      "name": "The 12 meridians",
       "handle": "Naturalist Home",
-      "note": "One pass through the twelve main channels. My Sunday opener, before anything narrower.",
+      "note": "One pass through the twelve main channels, before anything narrower.",
       "tags": [
         "Meridian"
       ],
@@ -3261,7 +3261,7 @@
       "id": "20260930-seed07",
       "name": "Quiet house, low tones",
       "handle": "Naturalist Home",
-      "note": "For rooms rather than people: phrases first, then two low tones. I leave it on when the house is empty.",
+      "note": "For rooms rather than people: phrases first, then two low tones. For when the house is empty.",
       "tags": [
         "Environmental Sound / Vibratio",
         "Energetic Clearing"
@@ -3303,7 +3303,7 @@
       "id": "20260930-seed08",
       "name": "Geometry with tones",
       "handle": "Naturalist Home",
-      "note": "A geometry list followed by two steady tones. I run it quietly in the background while drawing.",
+      "note": "A geometry list followed by two steady tones. Quiet background for drawing or desk work.",
       "tags": [
         "Sacred Geometry Architecture"
       ],
@@ -3348,7 +3348,7 @@
       "id": "20260930-seed09",
       "name": "Travel day",
       "handle": "Naturalist Home",
-      "note": "The evening I land. Low volume, feet up.",
+      "note": "For the evening you land. Low volume, feet up.",
       "tags": [
         "Sleep / Circadian Ecology",
         "Heart / Circulation"
@@ -3395,9 +3395,9 @@
     },
     {
       "id": "20260930-seed10",
-      "name": "Inner and outer gates",
+      "name": "Inner and Outer Gates: Neiguan and Waiguan",
       "handle": "Naturalist Home",
-      "note": "Neiguan and Waiguan with their channels. Seated, once through.",
+      "note": "The two points with their channels. Seated, once through.",
       "tags": [
         "Meridian"
       ],
@@ -3439,9 +3439,9 @@
     },
     {
       "id": "20260930-seed11",
-      "name": "Front and back",
+      "name": "Eight Extraordinary Meridians",
       "handle": "Naturalist Home",
-      "note": "The Conception and Governing vessels, then the other six. I play it after the twelve channels.",
+      "note": "The Conception and Governing vessels, then the other six. Follows on from the 12 meridians.",
       "tags": [
         "Meridian"
       ],
@@ -3487,7 +3487,7 @@
     },
     {
       "id": "20260930-seed13",
-      "name": "Five solids",
+      "name": "The five Platonic solids",
       "handle": "Naturalist Home",
       "note": "Tetrahedron to icosahedron, in order, then the set as a whole.",
       "tags": [
