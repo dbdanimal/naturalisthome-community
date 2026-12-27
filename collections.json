@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-12T21:28:11.912Z",
+  "updated": "2026-12-27T18:54:58.360Z",
   "collections": [
     {
       "id": "self-explorer",
@@ -131,9 +131,7 @@
         "20261002-path01",
         "20261016-form04",
         "20261006-path06",
-        "20261002-path05",
         "20261006-mold01",
-        "20261006-mold02",
         "20261006-viru01"
       ]
     },
@@ -180,7 +178,6 @@
       "blurb": "What the body lets go of: the fungal forms, then their toxins and the drainage",
       "sets": [
         "20261006-mold01",
-        "20261006-mold02",
         "20261006-drai01"
       ]
     },
@@ -190,8 +187,6 @@
       "name": "What the body carries",
       "blurb": "Dense elements and everyday chemicals, named as what the body lets go of",
       "sets": [
-        "20261006-carr01",
-        "20261006-carr02",
         "20261006-drai02",
         "20261006-skin02"
       ]
@@ -238,9 +233,7 @@
       "blurb": "Liver and gallbladder; kidneys and lymph",
       "sets": [
         "20261006-drai01",
-        "20261006-drai02",
-        "20261002-path05",
-        "20261006-mold02"
+        "20261006-drai02"
       ]
     },
     {
