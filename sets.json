@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-27T19:10:03.317Z",
+  "updated": "2026-12-27T19:10:26.513Z",
   "sets": [
     {
       "id": "20260930-seed12",
@@ -960,60 +960,6 @@
           "wf_am",
           "wf_fm",
           "wf_square"
-        ],
-        "wfHand": false,
-        "phraseRepeat": "1",
-        "frequencyMode": "proportional",
-        "sessionTimer": "",
-        "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": ""
-      },
-      "doctrine": "v27.44",
-      "published": "2026-10-07T02:13:50.023Z",
-      "starter": true
-    },
-    {
-      "id": "20261006-carr01",
-      "name": "Dense elements",
-      "handle": "Naturalist Home",
-      "note": "Each element named as something the body lets go of, then the drainage pathways it leaves by.",
-      "tags": [
-        "Liver Spleen Gallbladder",
-        "Kidney / Bladder",
-        "Lymphatic"
-      ],
-      "phrases": [
-        "Residual Mercury Burden Resolution",
-        "Residual Lead Burden Resolution",
-        "Residual Aluminum Burden Resolution",
-        "Residual Cadmium Burden Resolution",
-        "Residual Arsenic Burden Resolution",
-        "Residual Nickel Burden Resolution",
-        "Residual Thallium Burden Resolution",
-        "Residual Gadolinium Burden Resolution",
-        "Residual Bile Burden Resolution",
-        "Residual Renal Congestion Resolution",
-        "Residual Lymphoid Congestion Resolution",
-        "Residual Drainage Pathway Congestion Resolution"
-      ],
-      "rife": "",
-      "session": {
-        "waveforms": [
-          "wf_trapezoid",
-          "wf_stepped",
-          "wf_binaural",
-          "wf_burst",
-          "wf_dampsine",
-          "wf_noise",
-          "wf_pulse25",
-          "wf_sawtooth",
-          "wf_triangle",
-          "wf_am",
-          "wf_fm",
-          "wf_composite",
-          "wf_square",
-          "wf_dampsquare",
-          "wf_invsaw"
         ],
         "wfHand": false,
         "phraseRepeat": "1",
