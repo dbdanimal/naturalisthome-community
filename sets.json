@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-27T19:09:51.735Z",
+  "updated": "2026-12-27T19:10:03.317Z",
   "sets": [
     {
       "id": "20260930-seed12",
@@ -1014,63 +1014,6 @@
           "wf_square",
           "wf_dampsquare",
           "wf_invsaw"
-        ],
-        "wfHand": false,
-        "phraseRepeat": "1",
-        "frequencyMode": "proportional",
-        "sessionTimer": "",
-        "cycleLimit": "1",
-        "delayBetweenCyclesMinutes": ""
-      },
-      "doctrine": "v27.44",
-      "published": "2026-10-07T02:13:50.023Z",
-      "starter": true
-    },
-    {
-      "id": "20261006-carr02",
-      "name": "Plastics, solvents and household chemicals",
-      "handle": "Naturalist Home",
-      "note": "The everyday chemicals, named as what the body lets go of, with the liver and drainage last.",
-      "tags": [
-        "Liver Spleen Gallbladder",
-        "Lymphatic",
-        "Cellular"
-      ],
-      "phrases": [
-        "Residual Microplastic Resolution",
-        "Residual Phthalate Burden Resolution",
-        "Residual Bisphenol Burden Resolution",
-        "Residual Petrochemical Resolution",
-        "Residual Chemical Toxicant Resolution",
-        "Residual Aromatic Hydrocarbon Vapor Resolution",
-        "Residual Deposited Film Resolution",
-        "Residual Flame Retardant Burden Resolution",
-        "Residual Fluorinated Compound Burden Resolution",
-        "Residual Pesticide Residue Resolution",
-        "Residual Glyphosate Burden Resolution",
-        "Residual Chemical Residue Imprint Resolution",
-        "Residual Hepatic Congestion Resolution",
-        "Residual Drainage Pathway Congestion Resolution"
-      ],
-      "rife": "",
-      "session": {
-        "waveforms": [
-          "wf_triangle",
-          "wf_trapezoid",
-          "wf_stepped",
-          "wf_am",
-          "wf_fm",
-          "wf_binaural",
-          "wf_burst",
-          "wf_dampsine",
-          "wf_composite",
-          "wf_noise",
-          "wf_granular",
-          "wf_square",
-          "wf_pulse25",
-          "wf_dampsquare",
-          "wf_invsaw",
-          "wf_sawtooth"
         ],
         "wfHand": false,
         "phraseRepeat": "1",
